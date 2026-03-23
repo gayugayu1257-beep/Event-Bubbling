@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Advanced Events</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>⚡ Advanced Events</h1>
+
+<!-- Bubbling / Capturing -->
+<div id="parent">
+  Parent
+  <div id="child">Child</div>
+</div>
+
+<!-- Event Delegation -->
+<ul id="list">
+  <li>Item 1</li>
+</ul>
+<button onclick="addItem()">Add Item</button>
+
+<!-- Form -->
+<form id="form">
+  <input placeholder="Type something">
+  <button type="submit">Submit</button>
+</form>
+
+<!-- Search -->
+<input id="search" placeholder="Search...">
+
+<!-- Scroll -->
+<div id="scrollBox"></div>
+
+<!-- Drag & Drop -->
+<div id="drop">Drop File Here</div>
+
+<!-- Modal -->
+<button onclick="openModal()">Open Modal</button>
+<div id="modal">
+  <div class="box">
+    <span onclick="closeModal()">X</span>
+    <p>Modal Content</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
